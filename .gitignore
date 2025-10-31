@@ -1,0 +1,25 @@
+# Maven / Java
+target/
+*.class
+*.log
+
+# IDEs
+.vscode/
+.idea/
+.settings/
+.project
+.classpath
+
+# SO
+.DS_Store
+Thumbs.db
+
+# H2 database files (mantén la carpeta, ignora binarios)
+database/*.mv.db
+database/*.trace.db
+
+# Logs (guarda solo el de evidencia)
+logs/*
+!logs/output_full.txt
+!logs/.processed/
+!logs/sensores-*.csv
